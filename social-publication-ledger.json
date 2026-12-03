@@ -5532,8 +5532,14 @@
               "completedAt": "2026-12-03T22:57:53.083Z"
             },
             "post-1-image-2": {
-              "status": "in-flight",
-              "startedAt": "2026-12-03T22:57:54.164Z"
+              "status": "done",
+              "startedAt": "2026-12-03T22:57:54.164Z",
+              "result": {
+                "id": "2128624802562985985",
+                "mediaKey": "3_2128624802562985985",
+                "sha256": "9694da373fe17f9de43fbf875dc09b4c8bd84738028bb1540ba747b3067fee41"
+              },
+              "completedAt": "2026-12-03T22:57:55.970Z"
             }
           },
           "results": [],
