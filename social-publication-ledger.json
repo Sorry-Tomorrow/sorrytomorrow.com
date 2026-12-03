@@ -5429,7 +5429,7 @@
       "createdAt": "2026-12-03T22:57:20.360Z",
       "platforms": {
         "x": {
-          "status": "reserved",
+          "status": "posted-awaiting-verification",
           "startedAt": "2026-12-03T22:57:21.515Z",
           "steps": {
             "post-0-image-0": {
@@ -5559,7 +5559,50 @@
               "completedAt": "2026-12-03T22:58:01.353Z"
             }
           },
-          "results": [],
+          "results": [
+            {
+              "id": "2128624745445044375",
+              "url": "https://x.com/sorrytomorrowco/status/2128624745445044375",
+              "images": [
+                {
+                  "id": "2128624671545610240",
+                  "mediaKey": "3_2128624671545610240",
+                  "sha256": "c6049a65a1b9e094876eeed436d5f615d71036e7dcc67eacab9e0c748dc41aa3"
+                },
+                {
+                  "id": "2128624696228970496",
+                  "mediaKey": "3_2128624696228970496",
+                  "sha256": "a833920a3f44eb78032e570be5dd060173c58432b8a64e624c0c9e2a5d8a5216"
+                },
+                {
+                  "id": "2128624720258256896",
+                  "mediaKey": "3_2128624720258256896",
+                  "sha256": "70183e9ff3842a9e9342f21d0ee5b15d8bc67f5a38b0d114ce5db2763eb41dda"
+                }
+              ]
+            },
+            {
+              "id": "2128624825812013501",
+              "url": "https://x.com/sorrytomorrowco/status/2128624825812013501",
+              "images": [
+                {
+                  "id": "2128624757340086272",
+                  "mediaKey": "3_2128624757340086272",
+                  "sha256": "78084ce683d1ebc4c6c82e75a4ee9caba0c25b62c82ba7df28817c212ad24875"
+                },
+                {
+                  "id": "2128624780769427456",
+                  "mediaKey": "3_2128624780769427456",
+                  "sha256": "82fb9f11ab2d3078a64079ac5ec8fa74b8fe64c6b377ddbccc54cbc34bd18ac6"
+                },
+                {
+                  "id": "2128624802562985985",
+                  "mediaKey": "3_2128624802562985985",
+                  "sha256": "9694da373fe17f9de43fbf875dc09b4c8bd84738028bb1540ba747b3067fee41"
+                }
+              ]
+            }
+          ],
           "xReservedUsd": 1
         }
       }
