@@ -5651,8 +5651,13 @@
               "completedAt": "2026-12-03T22:58:17.915Z"
             },
             "post-0-image-2": {
-              "status": "in-flight",
-              "startedAt": "2026-12-03T22:58:19.153Z"
+              "status": "done",
+              "startedAt": "2026-12-03T22:58:19.153Z",
+              "result": {
+                "id": "18107505476361446",
+                "sha256": "0fc285e2e6a53c0adbf6cc30400b2e7438e5baa0b149abbc1b33c4d56887fe45"
+              },
+              "completedAt": "2026-12-03T22:58:23.923Z"
             }
           },
           "results": []
