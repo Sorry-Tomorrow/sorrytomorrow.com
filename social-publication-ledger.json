@@ -5429,7 +5429,7 @@
       "createdAt": "2026-12-03T22:57:20.360Z",
       "platforms": {
         "x": {
-          "status": "posted-awaiting-verification",
+          "status": "published",
           "startedAt": "2026-12-03T22:57:21.515Z",
           "steps": {
             "post-0-image-0": {
@@ -5603,7 +5603,30 @@
               ]
             }
           ],
-          "xReservedUsd": 1
+          "xReservedUsd": 1,
+          "verified": [
+            {
+              "id": "2128624745445044375",
+              "url": "https://x.com/sorrytomorrowco/status/2128624745445044375",
+              "attachmentIds": [
+                "2128624671545610240",
+                "2128624696228970496",
+                "2128624720258256896"
+              ],
+              "copyAndAltVerified": true
+            },
+            {
+              "id": "2128624825812013501",
+              "url": "https://x.com/sorrytomorrowco/status/2128624825812013501",
+              "attachmentIds": [
+                "2128624757340086272",
+                "2128624780769427456",
+                "2128624802562985985"
+              ],
+              "copyAndAltVerified": true
+            }
+          ],
+          "verifiedAt": "2026-12-03T22:58:03.837Z"
         }
       }
     }
