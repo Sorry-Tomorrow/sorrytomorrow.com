@@ -1,6 +1,11 @@
 {
   "schema": "sorry-tomorrow-public-social-posts-v1",
   "comics": {
+    "my-personal-assistant": {
+      "x": "https://x.com/sorrytomorrowco/status/2128624745445044375",
+      "instagram": "https://www.instagram.com/p/DggQcu2IfXN/",
+      "facebook": "https://www.facebook.com/122107583679458114/posts/122134559769458114"
+    },
     "rehuman": {
       "x": "https://x.com/sorrytomorrowco/status/2121380323090899020",
       "instagram": "https://www.instagram.com/p/DfsyAyCDRYT/",
