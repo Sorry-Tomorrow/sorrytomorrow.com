@@ -5757,7 +5757,12 @@
         "facebook": {
           "status": "reserved",
           "startedAt": "2026-12-03T22:58:58.747Z",
-          "steps": {},
+          "steps": {
+            "post-0-image-0": {
+              "status": "in-flight",
+              "startedAt": "2026-12-03T22:58:59.795Z"
+            }
+          },
           "results": []
         }
       }
