@@ -5813,8 +5813,12 @@
               "completedAt": "2026-12-03T22:59:21.076Z"
             },
             "post-0-publish": {
-              "status": "in-flight",
-              "startedAt": "2026-12-03T22:59:22.116Z"
+              "status": "done",
+              "startedAt": "2026-12-03T22:59:22.116Z",
+              "result": {
+                "id": "1380120908509290_122134559769458114"
+              },
+              "completedAt": "2026-12-03T22:59:27.365Z"
             }
           },
           "results": []
