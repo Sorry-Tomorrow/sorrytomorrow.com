@@ -5427,7 +5427,15 @@
       "sourceCommit": "7077ca2224c8d8614bb6502c6a2d6ae48fccc321",
       "runId": "47222480606",
       "createdAt": "2026-12-03T22:57:20.360Z",
-      "platforms": {}
+      "platforms": {
+        "x": {
+          "status": "reserved",
+          "startedAt": "2026-12-03T22:57:21.515Z",
+          "steps": {},
+          "results": [],
+          "xReservedUsd": 1
+        }
+      }
     }
   }
 }
