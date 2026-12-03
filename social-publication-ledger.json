@@ -5431,7 +5431,12 @@
         "x": {
           "status": "reserved",
           "startedAt": "2026-12-03T22:57:21.515Z",
-          "steps": {},
+          "steps": {
+            "post-0-image-0": {
+              "status": "in-flight",
+              "startedAt": "2026-12-03T22:57:22.998Z"
+            }
+          },
           "results": [],
           "xReservedUsd": 1
         }
