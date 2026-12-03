@@ -5629,7 +5629,7 @@
           "verifiedAt": "2026-12-03T22:58:03.837Z"
         },
         "instagram": {
-          "status": "posted-awaiting-verification",
+          "status": "published",
           "startedAt": "2026-12-03T22:58:05.289Z",
           "steps": {
             "post-0-image-0": {
@@ -5735,7 +5735,24 @@
                 }
               ]
             }
-          ]
+          ],
+          "verified": [
+            {
+              "id": "17955604839315484",
+              "url": "https://www.instagram.com/p/DggQcu2IfXN/",
+              "attachmentIds": [
+                "18112415195216570",
+                "17885575464584211",
+                "18127718767937942",
+                "17918306229285921",
+                "18087290027713950",
+                "17969448327211301"
+              ],
+              "copyAndAltVerified": true,
+              "containerId": "18107505596361446"
+            }
+          ],
+          "verifiedAt": "2026-12-03T22:58:57.623Z"
         }
       }
     }
