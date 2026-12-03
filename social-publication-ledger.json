@@ -5631,7 +5631,12 @@
         "instagram": {
           "status": "reserved",
           "startedAt": "2026-12-03T22:58:05.289Z",
-          "steps": {},
+          "steps": {
+            "post-0-image-0": {
+              "status": "in-flight",
+              "startedAt": "2026-12-03T22:58:06.593Z"
+            }
+          },
           "results": []
         }
       }
