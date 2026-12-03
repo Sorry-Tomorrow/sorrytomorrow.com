@@ -5419,6 +5419,15 @@
           }
         }
       }
+    },
+    "STORY-743AC7E7953544A0921010648E5673B8": {
+      "slug": "my-personal-assistant",
+      "title": "My Personal Assistant",
+      "manifestSha256": "361032ead9cf87d6d3361f33ac9735eb93ce4100765e1b4210f89f52922bfa36",
+      "sourceCommit": "7077ca2224c8d8614bb6502c6a2d6ae48fccc321",
+      "runId": "47222480606",
+      "createdAt": "2026-12-03T22:57:20.360Z",
+      "platforms": {}
     }
   }
 }
