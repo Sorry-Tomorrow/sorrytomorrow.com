@@ -5627,6 +5627,12 @@
             }
           ],
           "verifiedAt": "2026-12-03T22:58:03.837Z"
+        },
+        "instagram": {
+          "status": "reserved",
+          "startedAt": "2026-12-03T22:58:05.289Z",
+          "steps": {},
+          "results": []
         }
       }
     }
