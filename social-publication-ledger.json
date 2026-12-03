@@ -5687,8 +5687,12 @@
               "completedAt": "2026-12-03T22:58:41.310Z"
             },
             "post-0-carousel": {
-              "status": "in-flight",
-              "startedAt": "2026-12-03T22:58:42.620Z"
+              "status": "done",
+              "startedAt": "2026-12-03T22:58:42.620Z",
+              "result": {
+                "id": "18107505596361446"
+              },
+              "completedAt": "2026-12-03T22:58:47.646Z"
             }
           },
           "results": []
