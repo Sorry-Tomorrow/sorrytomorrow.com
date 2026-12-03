@@ -5487,8 +5487,13 @@
               "completedAt": "2026-12-03T22:57:38.818Z"
             },
             "post-0-publish": {
-              "status": "in-flight",
-              "startedAt": "2026-12-03T22:57:40.234Z"
+              "status": "done",
+              "startedAt": "2026-12-03T22:57:40.234Z",
+              "result": {
+                "id": "2128624745445044375",
+                "url": "https://x.com/sorrytomorrowco/status/2128624745445044375"
+              },
+              "completedAt": "2026-12-03T22:57:42.229Z"
             }
           },
           "results": [],
