@@ -5685,6 +5685,10 @@
                 "sha256": "4643544a57821b4bce27cf2b59520d59c02761497a191a3bc6ad561fcde3962a"
               },
               "completedAt": "2026-12-03T22:58:41.310Z"
+            },
+            "post-0-carousel": {
+              "status": "in-flight",
+              "startedAt": "2026-12-03T22:58:42.620Z"
             }
           },
           "results": []
