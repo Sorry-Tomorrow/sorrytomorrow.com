@@ -1,8 +1,8 @@
 {
   "schema": "sorry-tomorrow-reader-sharing-public-v1",
   "status": "approved",
-  "manifestSha256": "3338b167f4ac87c706c68e756fa3f7ad74c690efdd958e8c901877016b4f7ebc",
-  "approvalReceiptSha256": "e4f8c25ab910af704a9e90d7761cbd7eb61c653e8d15954a6559288eeb62bb68",
+  "manifestSha256": "537750344e235281854aea7ebaf4f7221bbb04df369e741d86ef4e713d1c6760",
+  "approvalReceiptSha256": "a3e8e147aa0fe6781216c723370eb2f2c0b69e3eba19d71c61f6ee77cfaf8b56",
   "episodes": {
     "executive-twin": {
       "status": "approved",
@@ -603,6 +603,31 @@
         "filename": "sorry-tomorrow-rehuman-complete.jpg"
       },
       "shareText": "Dex tries to cancel a subscription. His agent asks him to prove he’s human. Read reHUMAN."
+    },
+    "my-personal-assistant": {
+      "status": "approved",
+      "manifestSha256": "537750344e235281854aea7ebaf4f7221bbb04df369e741d86ef4e713d1c6760",
+      "approvalReceiptSha256": "a3e8e147aa0fe6781216c723370eb2f2c0b69e3eba19d71c61f6ee77cfaf8b56",
+      "preview": {
+        "src": "/comics/my-personal-assistant/sharing/v1/preview.jpg",
+        "width": 1200,
+        "height": 630,
+        "alt": "My Personal Assistant, a Sorry, Tomorrow comic. Token directs a crew of tiny robots from the nightstand as they prop a still-sleeping Dex up in bed.",
+        "sha256": "60a0ca29ddb09eb6ea16058e05895f7d8dc1996c78288f591bfe4d64bf1f858f",
+        "bytes": 201146,
+        "mimeType": "image/jpeg"
+      },
+      "download": {
+        "src": "/comics/my-personal-assistant/sharing/v1/complete.jpg",
+        "width": 2160,
+        "height": 3690,
+        "alt": "My Personal Assistant, a six-panel Sorry, Tomorrow comic. At sunrise, Token directs three robots to lift a sleeping Dex out of bed. They brush his teeth, fix his hair, straighten his jacket and spoon-feed him breakfast. Token drives while Dex sleeps in the back. At the office, helpers prop him at his laptop. A long straw runs from a steaming mug to his mouth. Mina leans over and asks, “Hey Dex! How was your morning?” Dex sits up with a grin and replies, “Extremely productive.” Token’s speech balloon shows an angry face while a helper coils the straw below the desk.",
+        "sha256": "24813f6a717cfe0cc8505d9f059147130f5089f912489947547b5a763923fcc1",
+        "bytes": 3684191,
+        "mimeType": "image/jpeg",
+        "filename": "sorry-tomorrow-my-personal-assistant-complete.jpg"
+      },
+      "shareText": "Getting Dex out of bed takes three robots. Token still has the rest of the morning to organize."
     }
   }
 }

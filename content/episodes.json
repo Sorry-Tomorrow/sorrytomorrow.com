@@ -17,6 +17,105 @@
   },
   "episodes": [
     {
+      "internalId": "STORY-743AC7E7953544A0921010648E5673B8",
+      "publicNumber": 25,
+      "publicVersion": "v0.0.25",
+      "slug": "my-personal-assistant",
+      "title": "My Personal Assistant",
+      "label": "Comic 025 · Ahead AI",
+      "previewOnly": false,
+      "shell": "art-first",
+      "readerLayout": "assistant",
+      "caption": "Dex sleeps in. His personal assistant still has to get him out of bed, dressed, fed, and to work on time.",
+      "ogImage": {
+        "src": "comics/my-personal-assistant/sharing/v1/preview.jpg",
+        "width": 1200,
+        "height": 630,
+        "alt": "My Personal Assistant, a Sorry, Tomorrow comic. Token directs a crew of tiny robots from the nightstand as they prop a still-sleeping Dex up in bed."
+      },
+      "art": [
+        {
+          "src": "comics/my-personal-assistant/p1.png",
+          "webpSrc": "comics/my-personal-assistant/p1.webp",
+          "width": 1254,
+          "height": 1329,
+          "alt": "At sunrise, three round-headed robots hoist a sleeping Dex upright in bed. His head tips back and his arm hangs limp. Token, a little square-headed robot, gestures from the nightstand."
+        },
+        {
+          "src": "comics/my-personal-assistant/p2.png",
+          "webpSrc": "comics/my-personal-assistant/p2.webp",
+          "width": 1254,
+          "height": 1329,
+          "alt": "Dex stands at the bathroom sink, eyes shut. One robot brushes his foamy teeth, another fixes his hair, and a third straightens his suit jacket. Token raises a finger from the counter."
+        },
+        {
+          "src": "comics/my-personal-assistant/p3.png",
+          "webpSrc": "comics/my-personal-assistant/p3.webp",
+          "width": 1296,
+          "height": 1289,
+          "alt": "At breakfast, one helper holds Dex by the chin while another lifts a spoonful of eggs to his open mouth. His eyes are still closed. Token gestures from the table beside his toast."
+        },
+        {
+          "src": "comics/my-personal-assistant/p4.png",
+          "webpSrc": "comics/my-personal-assistant/p4.webp",
+          "width": 1295,
+          "height": 1290,
+          "alt": "Token grips the steering wheel with both hands. Trees blur past the car as Dex sleeps in the back seat, head tipped back and hands folded in his lap."
+        },
+        {
+          "src": "comics/my-personal-assistant/p5.png",
+          "webpSrc": "comics/my-personal-assistant/p5.webp",
+          "width": 1216,
+          "height": 1364,
+          "alt": "Dex slumps at his office laptop with his eyes shut. Robots prop him up and guide his wrist. A long bendy straw reaches his lips from a steaming mug balanced on books. Token directs the helpers."
+        },
+        {
+          "src": "comics/my-personal-assistant/p6.png",
+          "webpSrc": "comics/my-personal-assistant/p6.webp",
+          "width": 1115,
+          "height": 1411,
+          "alt": "Mina leans over the desk and asks, “Hey Dex! How was your morning?” Wide awake, Dex grins, one hand on his keyboard. “Extremely productive.” Token’s balloon shows an angry face. Below the desk, a helper coils the straw."
+        }
+      ],
+      "panels": [
+        {
+          "description": "At sunrise, three round-headed robots hoist a sleeping Dex upright in bed. His head tips back and his arm hangs limp. Token, a little square-headed robot, gestures from the nightstand.",
+          "lines": []
+        },
+        {
+          "description": "Dex stands at the bathroom sink, eyes shut. One robot brushes his foamy teeth, another fixes his hair, and a third straightens his suit jacket. Token raises a finger from the counter.",
+          "lines": []
+        },
+        {
+          "description": "At breakfast, one helper holds Dex by the chin while another lifts a spoonful of eggs to his open mouth. His eyes are still closed. Token gestures from the table beside his toast.",
+          "lines": []
+        },
+        {
+          "description": "Token grips the steering wheel with both hands. Trees blur past the car as Dex sleeps in the back seat, head tipped back and hands folded in his lap.",
+          "lines": []
+        },
+        {
+          "description": "Dex slumps at his office laptop with his eyes shut. Robots prop him up and guide his wrist. A long bendy straw reaches his lips from a steaming mug balanced on books. Token directs the helpers.",
+          "lines": []
+        },
+        {
+          "description": "Mina leans over the desk. Wide awake, Dex grins with one hand on his keyboard. Token’s wordless balloon shows an angry face. Below the desk, a helper coils the straw.",
+          "lines": [
+            {
+              "speaker": "Mina",
+              "text": "Hey Dex! How was your morning?"
+            },
+            {
+              "speaker": "Dex",
+              "text": "Extremely productive."
+            }
+          ]
+        }
+      ],
+      "websitePublishedAt": "2026-12-03T22:50:13.872Z",
+      "displayDate": "v0.0.25"
+    },
+    {
       "internalId": "ST-REHUMAN",
       "publicNumber": 24,
       "publicVersion": "v0.0.24",

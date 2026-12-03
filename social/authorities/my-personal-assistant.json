@@ -1,0 +1,31 @@
+{
+  "schema": "sorry-tomorrow-owner-release-authority-v1",
+  "date": "2026-12-03",
+  "recordedAt": "2026-12-03T22:48:34Z",
+  "ownerInstruction": "Looks good, I approve the release package. Go ahead and publish My Personal Assistant to the website, X, Instagram, and Facebook. Keep LinkedIn export-only.",
+  "title": "My Personal Assistant",
+  "internalId": "STORY-743AC7E7953544A0921010648E5673B8",
+  "destinations": [
+    "website",
+    "x",
+    "instagram",
+    "facebook"
+  ],
+  "exportOnly": [
+    "linkedin"
+  ],
+  "approval3ReceiptSha256": "96ebcc64b743ad4ca916e27582982bd2dc1d486eee68dbd6209b8985afbe54da",
+  "sourceManifestSha256": "7e7119e8514f832869e10294841dfa0f0181afb07c7894a95a3507efb8052161",
+  "readerSharingManifestSha256": "537750344e235281854aea7ebaf4f7221bbb04df369e741d86ef4e713d1c6760",
+  "publicIdentity": {
+    "number": 25,
+    "displayVersion": "v0.0.25",
+    "slug": "my-personal-assistant",
+    "canonicalUrl": "https://sorrytomorrow.com/comics/my-personal-assistant/"
+  },
+  "accounts": {
+    "x": "2090544245585125376",
+    "instagram": "17841440843377082",
+    "facebook": "1380120908509290"
+  }
+}

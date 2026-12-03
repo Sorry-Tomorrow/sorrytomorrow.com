@@ -49,11 +49,11 @@ test("server-renders the data-driven homepage and archive", async () => {
   assert.match(html, /Oops… I Drifted Again/);
   assert.match(html, /The Magnification Spiral/);
   assert.match(html, /Founder, Inc\. LLC/);
-  assert.match(html, /Comic 024 · Ahead AI/);
-  assert.match(html, /<article[^>]*id="latest-comic"[^>]*data-comic-slug="rehuman"/);
+  assert.match(html, /Comic 025 · Ahead AI/);
+  assert.match(html, /<article[^>]*id="latest-comic"[^>]*data-comic-slug="my-personal-assistant"/);
   assert.match(html, /Chief Babysitting Engineer/);
   assert.match(html, /Working from Home, or Laundry from Work\?/);
-  assert.match(html, /comics\/rehuman\/p1\.webp/);
+  assert.match(html, /comics\/my-personal-assistant\/p1\.webp/);
   assert.match(html, /Bot-tourage/);
   assert.match(html, /Up, Up, and Out of Tokens/);
   assert.match(html, /Six-Figure Growth\?/);
@@ -169,7 +169,7 @@ test("keeps the finished surface free of starter residue", async () => {
   assert.match(route, /generateStaticParams/);
   assert.match(route, /generateMetadata/);
   assert.match(route, /CreativeWork/);
-  assert.equal(JSON.parse(catalog).episodes.length, 24);
+  assert.equal(JSON.parse(catalog).episodes.length, 25);
   assert.match(layout, /application\/rss\+xml/);
   assert.match(layout, /AnalyticsBeacon/);
   assert.equal([...castDeck.matchAll(/slug:\s*"/g)].length, 11);
@@ -215,7 +215,8 @@ test("released layout-specific comics render exact panels, versions and publicat
     const html = await response.text();
     assert.ok(!html.includes('content="noindex, nofollow"'), `Blocked indexing: ${episode.slug}`);
     assert.ok(!html.includes('href="/review/"'), `Private review link: ${episode.slug}`);
-    assert.ok(html.includes(episode.publicVersion), `Missing version: ${episode.slug}`);
+    const issueLabel = episode.readerLayout ? `${episode.label} · ${episode.publicVersion}` : episode.label;
+    assert.ok(html.includes(`<span>${issueLabel}</span>`), `Wrong episode heading: ${episode.slug}`);
     assert.ok(html.includes('property="article:published_time"'), `Missing publication date: ${episode.slug}`);
     assert.ok(html.includes(`href="https://sorrytomorrow.com/comics/${episode.slug}/"`), `Wrong canonical: ${episode.slug}`);
     assert.ok(!html.includes("Website preview") && !html.includes("Private preview"), episode.slug);
@@ -255,7 +256,8 @@ test("published navigation connects Founder through the latest release", async (
     ["funnel-or-flush", "chief-expendable-officer", "chief-image-officer"],
     ["chief-image-officer", "funnel-or-flush", "endless-loop"],
     ["endless-loop", "chief-image-officer", "rehuman"],
-    ["rehuman", "endless-loop", null],
+    ["rehuman", "endless-loop", "my-personal-assistant"],
+    ["my-personal-assistant", "rehuman", null],
   ]) {
     const response = await render(`/comics/${slug}`);
     assert.equal(response.status, 200);

@@ -2,7 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://sorrytomorrow.com/</loc>
-    <lastmod>2026-11-13T23:01:12.915Z</lastmod>
+    <lastmod>2026-12-03T22:50:13.872Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sorrytomorrow.com/comics/my-personal-assistant/</loc>
+    <lastmod>2026-12-03T22:50:13.872Z</lastmod>
   </url>
   <url>
     <loc>https://sorrytomorrow.com/comics/rehuman/</loc>
@@ -102,10 +106,10 @@
   </url>
   <url>
     <loc>https://sorrytomorrow.com/colophon/</loc>
-    <lastmod>2026-11-13T23:01:12.915Z</lastmod>
+    <lastmod>2026-12-03T22:50:13.872Z</lastmod>
   </url>
   <url>
     <loc>https://sorrytomorrow.com/privacy/</loc>
-    <lastmod>2026-11-13T23:01:12.915Z</lastmod>
+    <lastmod>2026-12-03T22:50:13.872Z</lastmod>
   </url>
 </urlset>

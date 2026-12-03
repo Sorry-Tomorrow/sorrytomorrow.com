@@ -107,9 +107,9 @@ test("produces a complete GitHub Pages artifact", async () => {
   assert.match(html, /Oops… I Drifted Again/);
   assert.match(html, /The Magnification Spiral/);
   assert.match(html, /Founder, Inc\. LLC/);
-  assert.match(html, /Comic 024 · Ahead AI/);
-  assert.match(html, /<article[^>]*id="latest-comic"[^>]*data-comic-slug="rehuman"/);
-  assert.match(html, /comics\/rehuman\/p1\.webp/);
+  assert.match(html, /Comic 025 · Ahead AI/);
+  assert.match(html, /<article[^>]*id="latest-comic"[^>]*data-comic-slug="my-personal-assistant"/);
+  assert.match(html, /comics\/my-personal-assistant\/p1\.webp/);
   assert.match(html, /Chief Babysitting Engineer/);
   assert.match(html, /Working from Home, or Laundry from Work\?/);
   assert.match(html, /Bot-tourage/);

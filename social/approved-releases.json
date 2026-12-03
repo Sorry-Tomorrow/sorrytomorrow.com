@@ -96,5 +96,12 @@
     "approval3Sha256": "20991ad9313a3ffc8d4d19e895168b0641070d2fcd485d12e79ed3647cd6ac69",
     "sourceManifestSha256": "f9ad5663193c3c6f9c50290cf0a59aaf54eb2d6c982e5a6cec5525f07abcbda0",
     "releaseAuthoritySha256": "88d8799acc10899300895a40b3ee314fbbdced5bc1607d87a09ade62928442d4"
+  },
+  "my-personal-assistant": {
+    "internalId": "STORY-743AC7E7953544A0921010648E5673B8",
+    "manifestSha256": "361032ead9cf87d6d3361f33ac9735eb93ce4100765e1b4210f89f52922bfa36",
+    "approval3Sha256": "96ebcc64b743ad4ca916e27582982bd2dc1d486eee68dbd6209b8985afbe54da",
+    "sourceManifestSha256": "7e7119e8514f832869e10294841dfa0f0181afb07c7894a95a3507efb8052161",
+    "releaseAuthoritySha256": "40f73675261842331df7ca4df37827e67232349b74261ec0e2d3843abdd8c052"
   }
 }
