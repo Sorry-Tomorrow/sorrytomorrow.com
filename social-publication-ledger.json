@@ -5775,6 +5775,10 @@
                 "sha256": "631afcdf725ac45f894b234b6fd55485cea4a2ef56479eaea8301e42b3bf6c9b"
               },
               "completedAt": "2026-12-03T22:59:06.617Z"
+            },
+            "post-0-image-2": {
+              "status": "in-flight",
+              "startedAt": "2026-12-03T22:59:07.739Z"
             }
           },
           "results": []
