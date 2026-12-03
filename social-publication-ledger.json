@@ -5695,8 +5695,13 @@
               "completedAt": "2026-12-03T22:58:47.646Z"
             },
             "post-0-publish": {
-              "status": "in-flight",
-              "startedAt": "2026-12-03T22:58:49.520Z"
+              "status": "done",
+              "startedAt": "2026-12-03T22:58:49.520Z",
+              "result": {
+                "id": "17955604839315484",
+                "containerId": "18107505596361446"
+              },
+              "completedAt": "2026-12-03T22:58:54.512Z"
             }
           },
           "results": []
