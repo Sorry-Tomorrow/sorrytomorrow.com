@@ -103,5 +103,12 @@
     "approval3Sha256": "96ebcc64b743ad4ca916e27582982bd2dc1d486eee68dbd6209b8985afbe54da",
     "sourceManifestSha256": "7e7119e8514f832869e10294841dfa0f0181afb07c7894a95a3507efb8052161",
     "releaseAuthoritySha256": "40f73675261842331df7ca4df37827e67232349b74261ec0e2d3843abdd8c052"
+  },
+  "how-to-recognize-ai": {
+    "internalId": "ST-HOW-TO-RECOGNIZE-AI",
+    "manifestSha256": "f42f33898504230bd118e4d515781f925e734464229ac61f8aec392257e31f29",
+    "approval3Sha256": "58dab3b3e375f937b6a4aa159ad4fbaf936b437dfe84069b8b384357902050de",
+    "sourceManifestSha256": "ef7d623c8846a1a7dd33864037b26b599ee8858ef396c8b6620a8717f409011a",
+    "releaseAuthoritySha256": "53af7c8d40ac394d9d9cad3caedc2aeaade701015242d5a304aafce0243efd48"
   }
 }

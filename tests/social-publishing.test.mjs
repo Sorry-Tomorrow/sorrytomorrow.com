@@ -438,3 +438,25 @@ test("Facebook uses own-post aggregate insights and records provider publication
   const result=await collectMetrics({ledger,api});assert.equal(result[0].posts[0].metrics.post_media_view,0);assert.equal(result[0].posts[0].metrics.post_reactions_like_total,3);assert.equal(state.verified[0].publishedAt,"2026-09-09T20:56:04.000Z");
   assert.ok(!JSON.stringify(ledger.data).includes("post_media_view"));
 });
+
+test("How to Recognize AI publishes only to Meta and preserves split-panel order", async () => {
+  const slug = "how-to-recognize-ai";
+  const release = JSON.parse(await readFile("social/releases/" + slug + ".json"));
+  const approved = JSON.parse(await readFile("social/approved-releases.json"))[slug];
+  const catalog = JSON.parse(await readFile("content/episodes.json"));
+  const policy = JSON.parse(await readFile("social/policy.json"));
+  validateManifest(release, approved, catalog, policy);
+  assert.deepEqual(Object.keys(release.platforms), ["instagram", "facebook"]);
+  const entry = { release, manifestSha256: approved.manifestSha256 };
+  const ledger = { data: { baselineExcludedIds: [], releases: {} }, save: async () => {} };
+  const attempts = [];
+  const api = { request: async platform => { attempts.push(platform); throw new Error("offline"); } };
+  const results = await executeRelease({ entry, ledger, api, root: process.cwd(), commit, runId: "26", policy });
+  assert.deepEqual(results.map(r => r.platform), ["instagram", "facebook"]);
+  assert.deepEqual(attempts, ["instagram", "facebook"]);
+  const extra = structuredClone(release);
+  extra.platforms.x = fixture().release.platforms.x;
+  assert.throws(() => validateManifest(extra, approved, catalog, policy));
+  release.platforms.instagram.posts[0].media.pop();
+  assert.throws(() => validateManifest(release, approved, catalog, policy));
+});

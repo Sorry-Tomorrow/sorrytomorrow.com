@@ -156,6 +156,17 @@ export function providerMediaUrl(media, platform, correction = null) {
   return url.href;
 }
 
+// The owner selected Meta only for this exact six-image edition.
+// Its first image combines panels 1–2 and the last two panels span two images each.
+export function publicationPlatforms(entry) {
+  if (entry.manifestSha256 === "f42f33898504230bd118e4d515781f925e734464229ac61f8aec392257e31f29") {
+    assert.equal(entry.release.internalId, "ST-HOW-TO-RECOGNIZE-AI");
+    assert.equal(entry.release.releaseAuthoritySha256, "53af7c8d40ac394d9d9cad3caedc2aeaade701015242d5a304aafce0243efd48");
+    return ["instagram", "facebook"];
+  }
+  return PLATFORMS;
+}
+
 export function validateManifest(release, approved, catalog, policy) {
   assert.equal(release.schema, "sorry-tomorrow-social-release-v1");
   assert.ok(slugValid(release.slug) && typeof release.internalId === "string" && release.internalId.length <= 100);
@@ -173,10 +184,11 @@ export function validateManifest(release, approved, catalog, policy) {
   assert.equal(approved.internalId, release.internalId);
   correctedReleaseBinding({release, manifestSha256:approved.manifestSha256}, policy);
   assert.ok(!policy.baselineExcludedIds.includes(release.internalId), "Existing comic excluded from backfill");
-  assert.deepEqual(Object.keys(release.platforms).sort(), [...PLATFORMS].sort(), "Require each approved destination");
+  const selected = publicationPlatforms({release, manifestSha256: approved.manifestSha256});
+  assert.deepEqual(Object.keys(release.platforms).sort(), [...selected].sort(), "Require each approved destination");
   assert.deepEqual(release.panelOrder, episode.art.map((_, i) => `p${i + 1}`), "Canonical panel order differs");
   const historical = historicalCaptionBinding(release, approved, policy);
-  for (const platform of PLATFORMS) {
+  for (const platform of selected) {
     const destination = release.platforms[platform];
     assert.equal(destination.accountId, platform === "x" ? accounts.xUserId : platform === "instagram" ? accounts.instagramId : accounts.facebookPageId);
     assert.ok(Array.isArray(destination.posts) && destination.posts.length > 0 && destination.posts.length <= (platform === "x" ? 3 : 1));
@@ -201,6 +213,12 @@ export function validateManifest(release, approved, catalog, policy) {
         }
       }
       if (shapes.length) assert.ok(shapes.every(ratio => Math.abs(ratio - shapes[0]) < 0.00001), "Carousel aspect ratios differ");
+    }
+    if (!selected.includes("x")) {
+      assert.deepEqual(destination.posts[0].media.map(item => item.panelIds),
+        [["p1","p2"],["p3"],["p4"],["p4"],["p5"],["p5"]]);
+      assert.deepEqual([...new Set(order)], release.panelOrder);
+      continue;
     }
     assert.deepEqual(order, release.panelOrder, "Missing, duplicated or reordered story panels");
   }

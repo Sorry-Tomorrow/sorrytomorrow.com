@@ -1,0 +1,32 @@
+{
+  "schema": "sorry-tomorrow-owner-release-authority-v1",
+  "date": "2026-12-17",
+  "recordedAt": "2026-12-17T18:21:38.968Z",
+  "ownerInstruction": "approved, go ahead and publish, however publish to everything except X",
+  "title": "How to Recognize AI",
+  "internalId": "ST-HOW-TO-RECOGNIZE-AI",
+  "destinations": [
+    "website",
+    "instagram",
+    "facebook"
+  ],
+  "excluded": [
+    "x"
+  ],
+  "exportOnly": [
+    "linkedin"
+  ],
+  "approval3ReceiptSha256": "58dab3b3e375f937b6a4aa159ad4fbaf936b437dfe84069b8b384357902050de",
+  "sourceManifestSha256": "ef7d623c8846a1a7dd33864037b26b599ee8858ef396c8b6620a8717f409011a",
+  "readerSharingManifestSha256": "ef85fe836d9fc317fbaaeec7d121497576872dfa7a9974911a3774263321a572",
+  "publicIdentity": {
+    "number": 26,
+    "slug": "how-to-recognize-ai",
+    "displayVersion": "v0.0.26",
+    "canonicalUrl": "https://sorrytomorrow.com/comics/how-to-recognize-ai/"
+  },
+  "accounts": {
+    "instagram": "17841440843377082",
+    "facebook": "1380120908509290"
+  }
+}

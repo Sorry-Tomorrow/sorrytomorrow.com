@@ -1,8 +1,8 @@
 {
   "schema": "sorry-tomorrow-reader-sharing-public-v1",
   "status": "approved",
-  "manifestSha256": "537750344e235281854aea7ebaf4f7221bbb04df369e741d86ef4e713d1c6760",
-  "approvalReceiptSha256": "a3e8e147aa0fe6781216c723370eb2f2c0b69e3eba19d71c61f6ee77cfaf8b56",
+  "manifestSha256": "ef85fe836d9fc317fbaaeec7d121497576872dfa7a9974911a3774263321a572",
+  "approvalReceiptSha256": "6fc4d429ea41e86d1c381c94cab048c83f8186f2de36be01df6d3c3506352fee",
   "episodes": {
     "executive-twin": {
       "status": "approved",
@@ -628,6 +628,31 @@
         "filename": "sorry-tomorrow-my-personal-assistant-complete.jpg"
       },
       "shareText": "Getting Dex out of bed takes three robots. Token still has the rest of the morning to organize."
+    },
+    "how-to-recognize-ai": {
+      "status": "approved",
+      "manifestSha256": "ef85fe836d9fc317fbaaeec7d121497576872dfa7a9974911a3774263321a572",
+      "approvalReceiptSha256": "6fc4d429ea41e86d1c381c94cab048c83f8186f2de36be01df6d3c3506352fee",
+      "preview": {
+        "src": "/comics/how-to-recognize-ai/sharing/v1/preview.jpg",
+        "width": 1200,
+        "height": 630,
+        "alt": "How to Recognize AI. Boomer invites Dex up as Token reaches for the Generate button.",
+        "sha256": "0a81f263e174da5aef631840757f6986a0177240530a93e1f892d6410df9987f",
+        "bytes": 325768,
+        "mimeType": "image/jpeg"
+      },
+      "download": {
+        "src": "/comics/how-to-recognize-ai/sharing/v1/complete.jpg",
+        "width": 2700,
+        "height": 2330,
+        "alt": "Boomer trains the team to spot AI using Dex as the model. They spot extra fingers, garbled signs and outrageous ads. The team votes for a potluck snapshot over a polished headshot. Both came from prompts. Dex wants the good one.",
+        "sha256": "6d26ba74936d56ce3670b3c0ee3f44f35f0d27eb4740866c4c93be5936e9434d",
+        "bytes": 3083097,
+        "mimeType": "image/jpeg",
+        "filename": "sorry-tomorrow-how-to-recognize-ai-complete.jpg"
+      },
+      "shareText": "Boomer needs a volunteer to teach the team how to spot AI. Dex has already picked his good side."
     }
   }
 }

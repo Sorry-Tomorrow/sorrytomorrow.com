@@ -49,11 +49,11 @@ test("server-renders the data-driven homepage and archive", async () => {
   assert.match(html, /Oops… I Drifted Again/);
   assert.match(html, /The Magnification Spiral/);
   assert.match(html, /Founder, Inc\. LLC/);
-  assert.match(html, /Comic 025 · Ahead AI/);
-  assert.match(html, /<article[^>]*id="latest-comic"[^>]*data-comic-slug="my-personal-assistant"/);
+  assert.match(html, /Comic 026 · Ahead AI/);
+  assert.match(html, /<article[^>]*id="latest-comic"[^>]*data-comic-slug="how-to-recognize-ai"/);
   assert.match(html, /Chief Babysitting Engineer/);
   assert.match(html, /Working from Home, or Laundry from Work\?/);
-  assert.match(html, /comics\/my-personal-assistant\/p1\.webp/);
+  assert.match(html, /comics\/how-to-recognize-ai\/p1\.png/);
   assert.match(html, /Bot-tourage/);
   assert.match(html, /Up, Up, and Out of Tokens/);
   assert.match(html, /Six-Figure Growth\?/);
@@ -169,7 +169,7 @@ test("keeps the finished surface free of starter residue", async () => {
   assert.match(route, /generateStaticParams/);
   assert.match(route, /generateMetadata/);
   assert.match(route, /CreativeWork/);
-  assert.equal(JSON.parse(catalog).episodes.length, 25);
+  assert.equal(JSON.parse(catalog).episodes.length, 26);
   assert.match(layout, /application\/rss\+xml/);
   assert.match(layout, /AnalyticsBeacon/);
   assert.equal([...castDeck.matchAll(/slug:\s*"/g)].length, 11);
@@ -257,7 +257,8 @@ test("published navigation connects Founder through the latest release", async (
     ["chief-image-officer", "funnel-or-flush", "endless-loop"],
     ["endless-loop", "chief-image-officer", "rehuman"],
     ["rehuman", "endless-loop", "my-personal-assistant"],
-    ["my-personal-assistant", "rehuman", null],
+    ["my-personal-assistant", "rehuman", "how-to-recognize-ai"],
+    ["how-to-recognize-ai", "my-personal-assistant", null],
   ]) {
     const response = await render(`/comics/${slug}`);
     assert.equal(response.status, 200);

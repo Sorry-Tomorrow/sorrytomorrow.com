@@ -1,0 +1,186 @@
+{
+  "schema": "sorry-tomorrow-social-release-v1",
+  "internalId": "ST-HOW-TO-RECOGNIZE-AI",
+  "slug": "how-to-recognize-ai",
+  "title": "How to Recognize AI",
+  "number": 26,
+  "canonicalUrl": "https://sorrytomorrow.com/comics/how-to-recognize-ai/",
+  "approval3Sha256": "58dab3b3e375f937b6a4aa159ad4fbaf936b437dfe84069b8b384357902050de",
+  "sourceManifestSha256": "ef7d623c8846a1a7dd33864037b26b599ee8858ef396c8b6620a8717f409011a",
+  "releaseAuthoritySha256": "53af7c8d40ac394d9d9cad3caedc2aeaade701015242d5a304aafce0243efd48",
+  "panelOrder": [
+    "p1",
+    "p2",
+    "p3",
+    "p4",
+    "p5"
+  ],
+  "platforms": {
+    "instagram": {
+      "accountId": "17841440843377082",
+      "posts": [
+        {
+          "text": "You volunteer for one training exercise and suddenly you’re the face of three ads. Swipe through Boomer’s AI workshop.\n\nHow to Recognize AI\nhttps://sorrytomorrow.com/comics/how-to-recognize-ai/?utm_source=instagram&utm_medium=organic_social&utm_campaign=comic-026-how-to-recognize-ai&utm_content=carousel",
+          "media": [
+            {
+              "path": "public/social/how-to-recognize-ai/instagram/p1.jpg",
+              "sha256": "d760a9be2e68689952912a15d59400e4bd4ae6e679c19932a44f3bb447230c2b",
+              "bytes": 757074,
+              "width": 1080,
+              "height": 1350,
+              "type": "image/jpeg",
+              "alt": "Boomer addresses Clara, Mina, Wes and Miles on video. “Today we’re learning how to recognize AI. Dex, would you come up here and volunteer?” Dex poses. Token reaches for GENERATE. Token projects a horrified Dex with ten fingers on each hand. Real Dex counts his fingers. Boomer says “#1 — Too many fingers!”",
+              "panelIds": [
+                "p1",
+                "p2"
+              ]
+            },
+            {
+              "path": "public/social/how-to-recognize-ai/instagram/p2.jpg",
+              "sha256": "7aab92a0a6d527394055d5723d283677c10d040f702d7e90d7ac5f14d790f4bf",
+              "bytes": 679638,
+              "width": 1080,
+              "height": 1350,
+              "type": "image/jpeg",
+              "alt": "#2 — Look for gibberish! “Dex, read the sign on the door.” His apron says COFEEEZ, the door OPNE 25/8, the bank TOTALLY REAL BANK. Dex flips the sign to CLSOED. “We’re clsoed.” Mina closes her wallet.",
+              "panelIds": [
+                "p3"
+              ]
+            },
+            {
+              "path": "public/social/how-to-recognize-ai/instagram/p3.jpg",
+              "sha256": "6eb10d80cca0c9522188c1512c91df2c443c6a932e5935a1a9d318dc97412131",
+              "bytes": 637556,
+              "width": 1080,
+              "height": 1350,
+              "type": "image/jpeg",
+              "alt": "#3 — Spot the AI slop! Sponsored ads show a muscular Dex with a giant pickle and a doctor Dex with a cash printer. “Doctors hate this one pickle!” “This printer made me a millionaire in 7 minutes!”",
+              "panelIds": [
+                "p4"
+              ]
+            },
+            {
+              "path": "public/social/how-to-recognize-ai/instagram/p4.jpg",
+              "sha256": "559a9322a1df14089d1f2548b5349734092ee8542f78a49f9e07f214b134f029",
+              "bytes": 576469,
+              "width": 1080,
+              "height": 1350,
+              "type": "image/jpeg",
+              "alt": "“Plumbers don’t want you to know this secret!” A crowned Dex sells a gold portable toilet. All three ads show five stars and BUY NOW. Real Dex offers his card. “How much for the toilet?”",
+              "panelIds": [
+                "p4"
+              ]
+            },
+            {
+              "path": "public/social/how-to-recognize-ai/instagram/p5.jpg",
+              "sha256": "f595e24ecc4559291ff76f6e85626abf87bf0800ec81686ada22d6ac11791c52",
+              "bytes": 625821,
+              "width": 1080,
+              "height": 1350,
+              "type": "image/jpeg",
+              "alt": "“Which one came from a camera?” The team points past a studio headshot to a photo of Dex eating a deviled egg, mustard on his cuff.",
+              "panelIds": [
+                "p5"
+              ]
+            },
+            {
+              "path": "public/social/how-to-recognize-ai/instagram/p6.jpg",
+              "sha256": "fd14010da167b22b64a527eca15c4815790aea51307612467422326d4a37fc39",
+              "bytes": 463479,
+              "width": 1080,
+              "height": 1350,
+              "type": "image/jpeg",
+              "alt": "#4 — A realistic face can be generated, too! Token shows two prompts. “Dex Vane, executive headshot, studio lighting” and “Dex accidentally opens the front camera at the office potluck.” Dex says “Send me the good one.”",
+              "panelIds": [
+                "p5"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "facebook": {
+      "accountId": "1380120908509290",
+      "posts": [
+        {
+          "text": "Boomer needs a volunteer to teach the team how to spot AI. Dex has already picked his good side.\n\nHow to Recognize AI\nhttps://sorrytomorrow.com/comics/how-to-recognize-ai/?utm_source=facebook&utm_medium=organic_social&utm_campaign=comic-026-how-to-recognize-ai&utm_content=carousel",
+          "media": [
+            {
+              "path": "public/social/how-to-recognize-ai/facebook/p1.jpg",
+              "sha256": "d760a9be2e68689952912a15d59400e4bd4ae6e679c19932a44f3bb447230c2b",
+              "bytes": 757074,
+              "width": 1080,
+              "height": 1350,
+              "type": "image/jpeg",
+              "alt": "Boomer addresses Clara, Mina, Wes and Miles on video. “Today we’re learning how to recognize AI. Dex, would you come up here and volunteer?” Dex poses. Token reaches for GENERATE. Token projects a horrified Dex with ten fingers on each hand. Real Dex counts his fingers. Boomer says “#1 — Too many fingers!”",
+              "panelIds": [
+                "p1",
+                "p2"
+              ]
+            },
+            {
+              "path": "public/social/how-to-recognize-ai/facebook/p2.jpg",
+              "sha256": "7aab92a0a6d527394055d5723d283677c10d040f702d7e90d7ac5f14d790f4bf",
+              "bytes": 679638,
+              "width": 1080,
+              "height": 1350,
+              "type": "image/jpeg",
+              "alt": "#2 — Look for gibberish! “Dex, read the sign on the door.” His apron says COFEEEZ, the door OPNE 25/8, the bank TOTALLY REAL BANK. Dex flips the sign to CLSOED. “We’re clsoed.” Mina closes her wallet.",
+              "panelIds": [
+                "p3"
+              ]
+            },
+            {
+              "path": "public/social/how-to-recognize-ai/facebook/p3.jpg",
+              "sha256": "6eb10d80cca0c9522188c1512c91df2c443c6a932e5935a1a9d318dc97412131",
+              "bytes": 637556,
+              "width": 1080,
+              "height": 1350,
+              "type": "image/jpeg",
+              "alt": "#3 — Spot the AI slop! Sponsored ads show a muscular Dex with a giant pickle and a doctor Dex with a cash printer. “Doctors hate this one pickle!” “This printer made me a millionaire in 7 minutes!”",
+              "panelIds": [
+                "p4"
+              ]
+            },
+            {
+              "path": "public/social/how-to-recognize-ai/facebook/p4.jpg",
+              "sha256": "559a9322a1df14089d1f2548b5349734092ee8542f78a49f9e07f214b134f029",
+              "bytes": 576469,
+              "width": 1080,
+              "height": 1350,
+              "type": "image/jpeg",
+              "alt": "“Plumbers don’t want you to know this secret!” A crowned Dex sells a gold portable toilet. All three ads show five stars and BUY NOW. Real Dex offers his card. “How much for the toilet?”",
+              "panelIds": [
+                "p4"
+              ]
+            },
+            {
+              "path": "public/social/how-to-recognize-ai/facebook/p5.jpg",
+              "sha256": "f595e24ecc4559291ff76f6e85626abf87bf0800ec81686ada22d6ac11791c52",
+              "bytes": 625821,
+              "width": 1080,
+              "height": 1350,
+              "type": "image/jpeg",
+              "alt": "“Which one came from a camera?” The team points past a studio headshot to a photo of Dex eating a deviled egg, mustard on his cuff.",
+              "panelIds": [
+                "p5"
+              ]
+            },
+            {
+              "path": "public/social/how-to-recognize-ai/facebook/p6.jpg",
+              "sha256": "fd14010da167b22b64a527eca15c4815790aea51307612467422326d4a37fc39",
+              "bytes": 463479,
+              "width": 1080,
+              "height": 1350,
+              "type": "image/jpeg",
+              "alt": "#4 — A realistic face can be generated, too! Token shows two prompts. “Dex Vane, executive headshot, studio lighting” and “Dex accidentally opens the front camera at the office potluck.” Dex says “Send me the good one.”",
+              "panelIds": [
+                "p5"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

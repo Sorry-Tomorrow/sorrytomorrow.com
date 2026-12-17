@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { accounts } from "../social-connections.mjs";
-import { json, hash, correctedReleaseBinding } from "./policy.mjs";
+import { json, hash, publicationPlatforms, correctedReleaseBinding } from "./policy.mjs";
 import { safeError, SocialError, publishPlatform, verifyPlatform } from "./adapters.mjs";
 
 export const LEDGER_BRANCH="social-publication-state";
@@ -78,7 +78,7 @@ export async function executeRelease({entry,ledger,api,root,commit,runId,policy,
     await ledger.save();
   }
   const report=[];
-  for(const platform of ["x","instagram","facebook"]) {
+  for(const platform of publicationPlatforms(entry)) {
     const prior=record.platforms[platform];
     if(prior?.status==="blocked-budget") {
       assert.equal(platform,"x");
