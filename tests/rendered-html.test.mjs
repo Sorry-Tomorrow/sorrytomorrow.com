@@ -49,11 +49,11 @@ test("server-renders the data-driven homepage and archive", async () => {
   assert.match(html, /Oops… I Drifted Again/);
   assert.match(html, /The Magnification Spiral/);
   assert.match(html, /Founder, Inc\. LLC/);
-  assert.match(html, /Comic 026 · Ahead AI/);
-  assert.match(html, /<article[^>]*id="latest-comic"[^>]*data-comic-slug="how-to-recognize-ai"/);
+  assert.match(html, /Comic 027 · Ahead AI/);
+  assert.match(html, /<article[^>]*id="latest-comic"[^>]*data-comic-slug="so-i-vibe-coded-and-designed-my-own-video-game"/);
   assert.match(html, /Chief Babysitting Engineer/);
   assert.match(html, /Working from Home, or Laundry from Work\?/);
-  assert.match(html, /comics\/how-to-recognize-ai\/p1\.png/);
+  assert.match(html, /comics\/so-i-vibe-coded-and-designed-my-own-video-game\/p1\.webp/);
   assert.match(html, /Bot-tourage/);
   assert.match(html, /Up, Up, and Out of Tokens/);
   assert.match(html, /Six-Figure Growth\?/);
@@ -169,7 +169,7 @@ test("keeps the finished surface free of starter residue", async () => {
   assert.match(route, /generateStaticParams/);
   assert.match(route, /generateMetadata/);
   assert.match(route, /CreativeWork/);
-  assert.equal(JSON.parse(catalog).episodes.length, 26);
+  assert.equal(JSON.parse(catalog).episodes.length, 27);
   assert.match(layout, /application\/rss\+xml/);
   assert.match(layout, /AnalyticsBeacon/);
   assert.equal([...castDeck.matchAll(/slug:\s*"/g)].length, 11);
@@ -258,7 +258,8 @@ test("published navigation connects Founder through the latest release", async (
     ["endless-loop", "chief-image-officer", "rehuman"],
     ["rehuman", "endless-loop", "my-personal-assistant"],
     ["my-personal-assistant", "rehuman", "how-to-recognize-ai"],
-    ["how-to-recognize-ai", "my-personal-assistant", null],
+    ["how-to-recognize-ai", "my-personal-assistant", "so-i-vibe-coded-and-designed-my-own-video-game"],
+    ["so-i-vibe-coded-and-designed-my-own-video-game", "how-to-recognize-ai", null],
   ]) {
     const response = await render(`/comics/${slug}`);
     assert.equal(response.status, 200);

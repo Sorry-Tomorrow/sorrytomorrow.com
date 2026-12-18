@@ -17,6 +17,63 @@
   },
   "episodes": [
     {
+      "internalId": "ST-VIBE-CODED-VIDEO-GAME",
+      "publicNumber": 27,
+      "publicVersion": "v0.0.27",
+      "slug": "so-i-vibe-coded-and-designed-my-own-video-game",
+      "title": "“So I vibe coded and designed my own video game!”",
+      "label": "Comic 027 · Ahead AI",
+      "previewOnly": false,
+      "shell": "art-first",
+      "readerLayout": "endless-loop",
+      "caption": "Mina builds a 3D RPG prototype in 14 minutes with an AI coding assistant. Then comes the first playtest. A comic about vibe coding, game development and debugging.",
+      "ogImage": {
+        "src": "comics/so-i-vibe-coded-and-designed-my-own-video-game/sharing/v1/preview.jpg",
+        "width": 1200,
+        "height": 630,
+        "alt": "“So I vibe coded and designed my own video game!” Day 1. 14 minutes of development. Mina Sparks leans back, eyes closed, smiling proudly. On her monitor a knight in silver armor surveys a sunlit castle, waterfalls and a soaring green dragon."
+      },
+      "art": [
+        {
+          "src": "comics/so-i-vibe-coded-and-designed-my-own-video-game/p1.png",
+          "webpSrc": "comics/so-i-vibe-coded-and-designed-my-own-video-game/p1.webp",
+          "alt": "Day 1. 14 minutes of development. Mina Sparks leans back, eyes closed, smiling proudly. On her monitor a knight in silver armor surveys a sunlit castle, waterfalls and a soaring green dragon.",
+          "width": 1720,
+          "height": 1855
+        },
+        {
+          "src": "comics/so-i-vibe-coded-and-designed-my-own-video-game/p2.png",
+          "webpSrc": "comics/so-i-vibe-coded-and-designed-my-own-video-game/p2.webp",
+          "alt": "11 days later... Mina tears at her hair amid spilled coffee. In front of an open wooden doorway, the knight’s eyes, teeth and visor float apart. One arm stretches across the screen in pink and black polygons. The dragon looks worried.",
+          "width": 1720,
+          "height": 2150
+        },
+        {
+          "src": "comics/so-i-vibe-coded-and-designed-my-own-video-game/p3.png",
+          "webpSrc": "comics/so-i-vibe-coded-and-designed-my-own-video-game/p3.webp",
+          "alt": "Fixed! A green check reads “All movement issues resolved.” A chestnut horse holds the reins and admires the view from a saddle on the armored knight, who gallops on all fours.",
+          "width": 1720,
+          "height": 2150
+        }
+      ],
+      "panels": [
+        {
+          "description": "Day 1. 14 minutes of development. Mina Sparks leans back, eyes closed, smiling proudly. On her monitor a knight in silver armor surveys a sunlit castle, waterfalls and a soaring green dragon.",
+          "lines": []
+        },
+        {
+          "description": "11 days later... Mina tears at her hair amid spilled coffee. In front of an open wooden doorway, the knight’s eyes, teeth and visor float apart. One arm stretches across the screen in pink and black polygons. The dragon looks worried.",
+          "lines": []
+        },
+        {
+          "description": "Fixed! A green check reads “All movement issues resolved.” A chestnut horse holds the reins and admires the view from a saddle on the armored knight, who gallops on all fours.",
+          "lines": []
+        }
+      ],
+      "websitePublishedAt": "2026-12-18T16:11:00.991Z",
+      "displayDate": "v0.0.27"
+    },
+    {
       "internalId": "ST-HOW-TO-RECOGNIZE-AI",
       "publicNumber": 26,
       "publicVersion": "v0.0.26",

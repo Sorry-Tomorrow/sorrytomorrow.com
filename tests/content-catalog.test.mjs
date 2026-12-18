@@ -8,14 +8,14 @@ const catalog = JSON.parse(
   await readFile(new URL("../content/episodes.json", import.meta.url), "utf8"),
 );
 
-test("keeps all twenty-six release entries in public reading order", async () => {
-  assert.equal(catalog.episodes.length, 26);
+test("keeps all twenty-seven release entries in public reading order", async () => {
+  assert.equal(catalog.episodes.length, 27);
   assert.deepEqual(
     catalog.episodes.map((episode) => episode.publicNumber),
-    [26, 25, 24, 23, 22, 21, 20, 19, 18, 17, 16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1],
+    [27, 26, 25, 24, 23, 22, 21, 20, 19, 18, 17, 16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1],
   );
-  assert.equal(new Set(catalog.episodes.map((episode) => episode.slug)).size, 26);
-  assert.equal(new Set(catalog.episodes.map((episode) => episode.internalId)).size, 26);
+  assert.equal(new Set(catalog.episodes.map((episode) => episode.slug)).size, 27);
+  assert.equal(new Set(catalog.episodes.map((episode) => episode.internalId)).size, 27);
   assert.equal(catalog.episodes.filter(episode => episode.previewOnly).length, 0);
   for (const episode of catalog.episodes) {
     assert.ok(!Number.isNaN(Date.parse(episode.websitePublishedAt)));

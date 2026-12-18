@@ -1,8 +1,8 @@
 {
   "schema": "sorry-tomorrow-reader-sharing-public-v1",
   "status": "approved",
-  "manifestSha256": "ef85fe836d9fc317fbaaeec7d121497576872dfa7a9974911a3774263321a572",
-  "approvalReceiptSha256": "6fc4d429ea41e86d1c381c94cab048c83f8186f2de36be01df6d3c3506352fee",
+  "manifestSha256": "df6c8cf8529ef22e8a261d02a389cf96b81cdceeea6bad9341a0d8c23d04852c",
+  "approvalReceiptSha256": "3182b0e051b4ecd28e4f8f1ccc29a9e74055a2f8b338fa533d99e28d41cd9ea6",
   "episodes": {
     "executive-twin": {
       "status": "approved",
@@ -653,6 +653,31 @@
         "filename": "sorry-tomorrow-how-to-recognize-ai-complete.jpg"
       },
       "shareText": "Boomer needs a volunteer to teach the team how to spot AI. Dex has already picked his good side."
+    },
+    "so-i-vibe-coded-and-designed-my-own-video-game": {
+      "status": "approved",
+      "manifestSha256": "df6c8cf8529ef22e8a261d02a389cf96b81cdceeea6bad9341a0d8c23d04852c",
+      "approvalReceiptSha256": "3182b0e051b4ecd28e4f8f1ccc29a9e74055a2f8b338fa533d99e28d41cd9ea6",
+      "preview": {
+        "src": "/comics/so-i-vibe-coded-and-designed-my-own-video-game/sharing/v1/preview.jpg",
+        "width": 1200,
+        "height": 630,
+        "alt": "“So I vibe coded and designed my own video game!” Day 1. 14 minutes of development. Mina Sparks leans back, eyes closed, smiling proudly. On her monitor a knight in silver armor surveys a sunlit castle, waterfalls and a soaring green dragon.",
+        "sha256": "8fd04afe09785764c6fc19db567db1c24b1d66609dcdd0b7cbcd611639b177a4",
+        "bytes": 486197,
+        "mimeType": "image/jpeg"
+      },
+      "download": {
+        "src": "/comics/so-i-vibe-coded-and-designed-my-own-video-game/sharing/v1/complete.jpg",
+        "width": 1600,
+        "height": 5660,
+        "alt": "“So I vibe coded and designed my own video game!” Day 1. 14 minutes of development. Mina Sparks leans back, eyes closed, smiling proudly. On her monitor a knight in silver armor surveys a sunlit castle, waterfalls and a soaring green dragon. 11 days later... Mina tears at her hair amid spilled coffee. In front of an open wooden doorway, the knight’s eyes, teeth and visor float apart. One arm stretches across the screen in pink and black polygons. The dragon looks worried. Fixed! A green check reads “All movement issues resolved.” A chestnut horse holds the reins and admires the view from a saddle on the armored knight, who gallops on all fours.",
+        "sha256": "41d233f2690d61d0cdf0bb10cc234214c4761479fbfc284974606c715505593a",
+        "bytes": 4925478,
+        "mimeType": "image/jpeg",
+        "filename": "sorry-tomorrow-so-i-vibe-coded-and-designed-my-own-video-game-complete.jpg"
+      },
+      "shareText": "Vibe coding a 3D RPG takes Mina 14 minutes. Debugging one doorway takes 11 days. A game dev comic about AI coding, playtesting and a very worried dragon."
     }
   }
 }
